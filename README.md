@@ -8,8 +8,8 @@
 <img height="300" width="300" align="right" src="/vlogo2.png" alt="Logo">
 
 # About <span style="color:#FF9100">Me</span>:
-🎓 I'm currently diving deep into **Generative AI** and exploring frameworks like **LangChain**.  
-👨‍💻 Actively working on **AI/ML projects** and honing my skills in **Large Language Models (LLMs)**.  
+🎓 I'm currently diving deeper into **Generative and Agentic AI** and exploring frameworks like **n8n and AI Agents**.  
+👨‍💻 Actively working on **AI/ML projects** and honing my skills in **Large Language Models (LLMs) and AI infrastructure**.  
 💬 Ask me about **AI, Programming, or anything tech-related**—I love sharing knowledge!  
 🌱 Learning: **Prompt Engineering, Fine-Tuning LLMs, and AI Deployment**.  
 ✨ Fun fact: I believe AI can make life easier and more creative!  
@@ -52,7 +52,7 @@ class AIEngineer:
         self.name = "Vanshaj Raghuvanshi"
         self.current_focus = "Generative AI & LLMs"
         self.interests = [
-            "AI/ML Research",
+            "AI/ML Development",
             "Prompt Engineering",
             "Creative Coding",
             "Anime & Sci-Fi",
