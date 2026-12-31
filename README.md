@@ -1,90 +1,66 @@
-<img height="300" width="1240" src="/banner.jpeg" alt="AI Engineer Banner">
+<img src="galaxy.svg" width="100%" alt="Vanshaj Raghuvanshi. I build systems: AI agents, backends and full apps. A galaxy with one star for each of my GitHub contributions, newest at the core.">
 
-<h1 align="center">Hello there, I am Vanshaj Raghuvanshi 👋</h1>
-<h3 align="center">AI Engineer | Generative AI Enthusiast | Software Developer 🚀</h3>
+I build systems end to end: tool-calling agents and RAG, the backends and observability behind them, and the desktop, web and Android apps people use them in. Based in Dehradun, India.
 
-<br>
+[![Portfolio](https://img.shields.io/badge/Portfolio-vanshajraghuvanshi.dev-FF9100?style=flat-square)](https://vanshajraghuvanshi.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/vanshajraghuvanshi) [![Medium](https://img.shields.io/badge/Medium-2b2925?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@vanshajraghuvanshi) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/732858986717511760) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/vanshajr_0410) [![MyAnimeList](https://img.shields.io/badge/MyAnimeList-2E51A2?style=flat-square&logo=myanimelist&logoColor=white)](https://myanimelist.net/profile/VanshajR)
 
-<img height="300" width="300" align="right" src="/vlogo2.png" alt="Logo">
+## Things I've built
 
-# About <span style="color:#FF9100">Me</span>:
-🎓 I'm currently diving deeper into **Generative and Agentic AI** and exploring frameworks like **n8n and AI Agents**.  
-👨‍💻 Actively working on **AI/ML projects** and honing my skills in **Large Language Models (LLMs) and AI infrastructure**.  
-💬 Ask me about **AI, Programming, or anything tech-related**—I love sharing knowledge!  
-🌱 Learning: **Prompt Engineering, Fine-Tuning LLMs, and AI Deployment**.  
-✨ Fun fact: I believe AI can make life easier and more creative!  
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/VanshajR/ashiato"><img src="https://raw.githubusercontent.com/VanshajR/ashiato/HEAD/shots/g-home-dark.webp" width="100%" alt="Ashiato's home screen"></a>
+<h3><a href="https://github.com/VanshajR/ashiato">Ashiato</a></h3>
+<p>An anime browser and player that keeps AniList and MyAnimeList up to date as you watch. Its AI assistant finds shows, works out watch orders and suggests list changes for you to confirm. For Windows, Linux and Android.</p>
+<p><img src="https://img.shields.io/github/v/release/VanshajR/ashiato?style=flat-square&color=FF9100&label=latest" alt="Latest Ashiato release"> <img src="https://img.shields.io/github/downloads/VanshajR/ashiato/total?style=flat-square&color=2b2925" alt="Ashiato downloads"></p>
+<p><sub>TypeScript, Electron, Kotlin, LLM tool calling</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/VanshajR/depthpad"><img src="https://raw.githubusercontent.com/VanshajR/depthpad/HEAD/docs/screenshot-live.png" width="100%" alt="Depthpad showing key depth and the virtual controller"></a>
+<h3><a href="https://github.com/VanshajR/depthpad">Depthpad</a></h3>
+<p>Turns a Hall-effect keyboard into an analog controller. Press a key further and the stick moves further.</p>
+<p><img src="https://img.shields.io/github/v/release/VanshajR/depthpad?style=flat-square&color=FF9100&label=latest" alt="Latest Depthpad release"> <img src="https://img.shields.io/github/downloads/VanshajR/depthpad/total?style=flat-square&color=2b2925" alt="Depthpad downloads"></p>
+<p><sub>Rust, Tauri, Svelte</sub></p>
+</td>
+</tr>
+</table>
 
-## 🚀 Portfolio: <a href="https://www.vanshajraghuvanshi.me">Visit My Portfolio</a>
+| Project | What it does | Built with |
+|---|---|---|
+| **[Axiom](https://github.com/VanshajR/axiom)** | The assistant on [my site](https://vanshajraghuvanshi.dev). Its tools are a public MCP server, and it switches between Groq and Gemini when one is down. | Python, FastAPI, MCP |
+| **[AniKit](https://anikit.cc)** | The web companion to Ashiato, with lists, season recaps and discussions. Its AI assistant can name a show from a vague description, search your list and find similar anime. It runs on your own key and moves to your next model when one is busy. | Next.js, Cloudflare Workers, Turso, LLM tool calling |
+| **[Ancile](https://github.com/VanshajR/ancile)** | A self-hosted Discord security bot that stops nukes and raids, then restores what was deleted. Staff can tell its AI agent what to do in plain words, within their own permissions, and it can judge unclear messages against your rules. Works with cloud models or local ones through Ollama. | TypeScript, SQLite, Docker, LLM agents |
+| **[LLM Insight Engine](https://github.com/VanshajR/LLM-Observability)** | Traces LLM calls from any provider with plain OpenTelemetry, so the model code contains no tracing logic. | Python, OpenTelemetry, Langfuse |
+| **[OpenResponses-MCP](https://github.com/VanshajR/OpenResponses-MCP)** | An agent that defines its tools once in MCP and lets models from different providers call them. | Python, MCP, Docker |
+| **[EV Digital Twin](https://github.com/VanshajR/EV_Digital_Twin)** | Mirrors a fleet of 601 electric vehicles, with battery simulation and health prediction. | Go, Python, React, MongoDB |
 
-## 🔗 Let's Connect:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/vanshajr_0410?igsh=MWFsMWNsMmh1MjhmNA==)  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/vanshajraghuvanshi)   [![Discord](https://img.shields.io/badge/@targaryen001.-5539CC.svg?logo=discord&logoColor=white)](https://discord.com/users/732858986717511760) [![MyAnimeList](https://img.shields.io/badge/MyAnimeList-2E51A2?logo=myanimelist&logoColor=white)](https://myanimelist.net/profile/VanshajR)
+## Where I've worked
 
----
+- **DXFactor**, Software Engineering Intern (Feb to Jun 2026). Built a multi-tenant RAG platform, an AI voice-agent platform, and a routing layer across OpenAI, Anthropic and Gemini. The RAG platform handled 1,700+ requests per second, and Redis caching cut lookup latency by 57%.
+- **DRDO**, AI Research and Development Intern (Jun 2025 to Feb 2026). Used GANs and Vision Transformers to complete partly hidden images, and curated a dataset of 20,000+ images.
 
-# 💻 Tech <span style="color:#FF9100">Stack</span>:
-### **AI/ML Tools/Libraries:**
-![LangChain](https://img.shields.io/badge/LangChain-00ADD8?style=for-the-badge&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
+## What I work with
 
-### **Programming Languages:**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PLSQL](https://img.shields.io/badge/PLSQL-F80000?style=for-the-badge&logo=oracle&logoColor=black) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ckotlin%2Ccpp%2Cpytorch%2Ctensorflow%2Cfastapi%2Cnodejs%2Cpostgres%2Cmongodb%2Credis%2Creact%2Cnextjs%2Celectron%2Ctauri%2Cdocker%2Caws%2Ccloudflare%2Cvercel&perline=10&theme=dark">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,kotlin,cpp,pytorch,tensorflow,fastapi,nodejs,postgres,mongodb,redis,react,nextjs,electron,tauri,docker,aws,cloudflare,vercel&perline=10&theme=light" alt="Python, TypeScript, JavaScript, Kotlin, C++, PyTorch, TensorFlow, FastAPI, Node.js, PostgreSQL, MongoDB, Redis, React, Next.js, Electron, Tauri, Docker, AWS, Cloudflare and Vercel">
+</picture>
 
-### **Web Development:**
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-009639.svg?style=for-the-badge&logo=nginx&logoColor=white)  
+Also MCP, LangChain, Hugging Face, Langfuse, OpenTelemetry, Pinecone and Neo4j. I dabble in Go and Rust.
 
-### **Data Science:**
-![Pandas](https://img.shields.io/badge/pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white)  
+## GitHub activity
 
-### **DevOps & Cloud:**
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)  ![Amazon Web Services](https://img.shields.io/badge/AWS-FF9900.svg?style=for-the-badge&logo=Amazon_AWS&logoColor=white) ![CloudFlare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=Cloudinary&logoColor=white)
+<p>
+<img height="170" src="https://bakamitai.vercel.app/api?username=VanshajR&show_icons=true&theme=codeSTACKr&include_all_commits=true&count_private=true" alt="Vanshaj's GitHub stats">
+<img height="170" src="https://bakamitai.vercel.app/api/top-langs/?username=VanshajR&theme=codeSTACKr&layout=compact&langs_count=8&hide=jupyter%20notebook" alt="Vanshaj's most used languages">
+</p>
 
-### **Databases:**
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VanshajR&theme=codeSTACKr" alt="Vanshaj's contributions over the past year">
 
-### **Operating Systems:**
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
----
+<img src="https://github-profile-trophy-one-theta.vercel.app/?username=VanshajR&no-frame=true&theme=gruvbox&row=1&column=10" alt="Vanshaj's GitHub trophies">
 
-## My <span style="color:#FF9100">Background</span>:
+[![Vanshaj's Holopin badges](https://holopin.me/vanshajr)](https://holopin.io/@vanshajr)
 
-```python
-class AIEngineer:
-    def __init__(self):
-        self.name = "Vanshaj Raghuvanshi"
-        self.current_focus = "Generative AI & LLMs"
-        self.interests = [
-            "AI/ML Development",
-            "Prompt Engineering",
-            "Creative Coding",
-            "Anime & Sci-Fi",
-            "FPS Gaming",
-            "Space Exploration",
-            "Music & Art"
-        ]
-    
-    def hometown(self):
-        return "Dehradun, Uttarakhand, India"
-    
-    def goals(self):
-        return [
-            "Build impactful AI solutions",
-            "Master Generative AI tools",
-            "Contribute to open-source AI projects",
-            "Explore AI ethics and responsible AI"
-        ]
+![Profile views](https://komarev.com/ghpvc/?username=VanshajR&color=ff652f&style=for-the-badge)
 
-me = AIEngineer()
-```
-
-## 📈 GitHub <span style="color:#FF9100">Statistics</span>:
-
-<p align="left"> <img height="180em" src="https://bakamitai.vercel.app/api?username=VanshajR&show_icons=true&theme=codeSTACKr&include_all_commits=true&count_private=true"/> <img height="180em" src="https://bakamitai.vercel.app/api/top-langs/?username=VanshajR&theme=codeSTACKr&layout=compact&langs_count=8"/> <img height="230em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VanshajR&theme=codeSTACKr"/> </p>
-
-![](https://komarev.com/ghpvc/?username=VanshajR&color=ff652f&style=for-the-badge)
-
-![](https://github-profile-trophy-one-theta.vercel.app/?username=VanshajR&no-frame=true&theme=gruvbox&row=1&column=10)
-
-## 🦖 Holopin <span style="color:#FF9100">Badges</span>:
-[![An image of @vanshajr's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/vanshajr)](https://holopin.io/@vanshajr)
-
-## 💡 Let's Build the Future of AI Together!
-Feel free to reach out for collaborations, discussions, or just to chat about AI and tech!
+Building something with agents, or found a bug in one of my apps? [Come say hi](https://www.linkedin.com/in/vanshajraghuvanshi).
